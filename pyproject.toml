@@ -9,6 +9,9 @@ authors = [
 requires-python = ">=3.10"
 dependencies = []
 
+[project.urls]
+repository = "https://github.com/AlexLemna/WELL_KNOWN_AULD"
+
 [build-system]
 requires = ["uv_build>=0.9.11,<0.10.0"]
 build-backend = "uv_build"
