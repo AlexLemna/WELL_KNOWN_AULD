@@ -1,0 +1,25 @@
+[project]
+name = "auld-well-known"
+version = "1"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Alexander Lloyd Lemna", email = "no@e.mail" }
+]
+requires-python = ">=3.10"
+dependencies = []
+
+[build-system]
+requires = ["uv_build>=0.9.11,<0.10.0"]
+build-backend = "uv_build"
+
+[dependency-groups]
+dev = [
+    "black>=26.3.1",
+    "isort>=8.0.1",
+    "pytest>=9.0.3",
+    "reuse>=6.2.0",
+]
+
+[tool.uv.build-backend]
+module-name = "auld.magic"
